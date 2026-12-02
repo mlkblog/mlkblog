@@ -9,7 +9,7 @@ Blog oficial de los Becarios del Programa de Becas Martin Luther King Jr. Objeti
 - Animaciones con **CSS nativo** y JS mínimo (sin Framer Motion, para no cargar React). Toda animación respeta `prefers-reduced-motion`.
 - Contenido con **Content Collections** (`src/content.config.ts`).
 
-Comandos: `npm run dev` (http://localhost:4321), `npm run build`, `npm run preview`, **`npm run verificar`** (tipos + build + revisión de enlaces, `alt`, IDs, un `h1` por página, metadatos y peso del HTML ≤ 60 KB). Correr `verificar` antes de cada publicación.
+Comandos: `npm run dev` (http://localhost:4321), `npm run build`, `npm run preview`, **`npm run verificar`** (tipos + build + revisión de enlaces, `alt`, IDs, un `h1` por página, metadatos y peso del HTML ≤ 20 KB comprimido con gzip). Correr `verificar` antes de cada publicación.
 
 ### Publicación y rutas
 

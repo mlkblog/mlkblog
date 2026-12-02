@@ -2,9 +2,12 @@
 // Uso: npm run verificar  (corre astro check + build + este script)
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { gzipSync } from 'node:zlib';
 
 const DIST = 'dist';
-const MAX_HTML_KB = 60;
+// Peso comprimido (gzip), que es lo que GitHub Pages envía al teléfono. El CSS incrustado
+// (~33 KB sin comprimir) es un costo fijo de cada página; el texto de una crónica larga cuesta poco.
+const MAX_HTML_GZ_KB = 20;
 // Carpeta base del sitio (p. ej. "/mlkblog" en GitHub Pages); los enlaces la incluyen, dist/ no
 const BASE = (readFileSync('astro.config.mjs', 'utf8').match(/^\s*base:\s*['"]([^'"]*)['"]/m)?.[1] ?? '').replace(/\/+$/, '');
 const paginas = [];
@@ -30,8 +33,8 @@ const existe = (url) => {
 const problemas = [];
 for (const archivo of paginas) {
   const html = readFileSync(archivo, 'utf8');
-  const kb = Buffer.byteLength(html) / 1024;
-  if (kb > MAX_HTML_KB) problemas.push(`${archivo}: pesa ${kb.toFixed(0)} KB (máx. ${MAX_HTML_KB} KB)`);
+  const kb = gzipSync(html, { level: 9 }).length / 1024;
+  if (kb > MAX_HTML_GZ_KB) problemas.push(`${archivo}: pesa ${kb.toFixed(1)} KB comprimido (máx. ${MAX_HTML_GZ_KB} KB)`);
 
   for (const [, url] of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
     if (!url.startsWith('//') && !existe(url)) problemas.push(`${archivo}: enlace roto ${url}`);
