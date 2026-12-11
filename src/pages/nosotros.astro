@@ -1,8 +1,11 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
+import { COHORTES } from '../content.config';
 
 const becarios = await getCollection('becarios');
+// El equipo se muestra agrupado por cohorte, de la más antigua a la más nueva
+const porCohorte = COHORTES.map((c) => ({ cohorte: c, miembros: becarios.filter((b) => b.data.cohorte === c) })).filter((g) => g.miembros.length);
 const valores = [
   { nombre: 'Servicio', patron: 'zigzag', fondo: '#addfe9', trazo: 'a', texto: 'Ponemos nuestro tiempo y lo que aprendemos al servicio de quien lo necesita.' },
   { nombre: 'Justicia', patron: 'rombos', fondo: '#273591', trazo: 'b', texto: 'Trabajamos para que más personas tengan las mismas oportunidades.' },
@@ -19,12 +22,12 @@ const tonosEquipo = [
 ];
 const iniciales = (n: string) => (n.startsWith('[') ? 'MLK' : n.split(' ').map((p) => p[0]).slice(0, 2).join(''));
 ---
-<Layout titulo="Nosotros" descripcion="Quiénes son los Becarios MLK del Centro Colombo Americano: historia del programa, valores y equipo.">
+<Layout titulo="Nosotros" descripcion="Quiénes son los Becarios MLK del Centro Colombo Americano: las cohortes 2026–2027 y 2026–2028, la historia del programa, sus valores y su equipo.">
   <section class="contenedor grid gap-10 pb-16 pt-12 md:grid-cols-[1.2fr_1fr] md:pt-20">
     <div class="flex flex-col gap-6">
       <h1 class="text-5xl font-extrabold sm:text-6xl">Una beca que se devuelve en servicio</h1>
       <p class="prosa text-xl text-gris">
-        El Programa de Becas Martin Luther King Jr. del Centro Colombo Americano apoya a jóvenes con vocación de liderazgo. A cambio, cada cohorte se compromete a diseñar y ejecutar obras sociales con comunidades.
+        El Programa de Becas Martin Luther King Jr. del Centro Colombo Americano apoya a jóvenes con vocación de liderazgo. A cambio, cada cohorte se compromete a diseñar y ejecutar obras sociales con comunidades. Hoy somos dos cohortes, la 2026–2027 y la 2026–2028, acompañadas por MLK Alumni, la red de egresados del programa.
       </p>
     </div>
     <div class="prosa self-end rounded-foto bg-crema p-6 text-base sm:p-8">
@@ -60,15 +63,20 @@ const iniciales = (n: string) => (n.startsWith('[') ? 'MLK' : n.split(' ').map((
       <h2 class="text-4xl font-extrabold sm:text-5xl">El equipo</h2>
       <p class="text-gris">Perfiles de ejemplo: se editan en <code class="rounded bg-papel px-1.5">src/content/becarios.json</code></p>
     </div>
-    <ul class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-      {becarios.map(({ data: b }, i) => (
-        <li class:list={['flex flex-col gap-3 border-t-4 pt-5', tonosEquipo[i % tonosEquipo.length].borde]}>
-          <span class:list={['grid size-20 place-items-center rounded-full font-display text-xl font-extrabold', tonosEquipo[i % tonosEquipo.length].circulo]} aria-hidden="true">{iniciales(b.nombre)}</span>
-          <h3 class="text-xl font-extrabold">{b.nombre}</h3>
-          <p class="text-gris">{b.carrera} · Cohorte {b.cohorte}</p>
-          <p class="italic">«{b.frase}»</p>
-        </li>
-      ))}
-    </ul>
+    {porCohorte.map((g) => (
+      <div class="flex flex-col gap-6">
+        <h3 class="text-2xl font-extrabold">Cohorte {g.cohorte}</h3>
+        <ul class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {g.miembros.map(({ data: b }, i) => (
+            <li class:list={['flex flex-col gap-3 border-t-4 pt-5', tonosEquipo[i % tonosEquipo.length].borde]}>
+              <span class:list={['grid size-20 place-items-center rounded-full font-display text-xl font-extrabold', tonosEquipo[i % tonosEquipo.length].circulo]} aria-hidden="true">{iniciales(b.nombre)}</span>
+              <h4 class="text-xl font-extrabold">{b.nombre}</h4>
+              <p class="text-gris">{b.carrera}</p>
+              <p class="italic">«{b.frase}»</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
   </section>
 </Layout>

@@ -5,6 +5,8 @@ import { z } from 'astro/zod';
 /** Categorías de las crónicas. Para agregar una nueva, añádela aquí y dale color en src/lib/categorias.ts. */
 export const CATEGORIAS = ['Educación', 'Medio Ambiente', 'Comunidad', 'Nuestro grupo'] as const;
 /** Categorías que no son obras sociales: no suman a las cifras de impacto ni muestran personas u horas. */
+// Cohortes activas del programa (de la más antigua a la más nueva). Al llegar una cohorte nueva, agrégala aquí.
+export const COHORTES = ['2026–2027', '2026–2028'] as const;
 export const SIN_IMPACTO: readonly string[] = ['Nuestro grupo'];
 export const esObraSocial = (categoria: string) => !SIN_IMPACTO.includes(categoria);
 
@@ -37,7 +39,7 @@ const becarios = defineCollection({
     nombre: z.string(),
     carrera: z.string(),
     frase: z.string().max(90),
-    cohorte: z.string(),
+    cohorte: z.enum(COHORTES),
   }),
 });
 

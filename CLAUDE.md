@@ -74,6 +74,8 @@ Auditoría Lighthouse del 15 nov 2026: 99–100 en rendimiento, 100 en accesibil
 5. Si un campo falta o tiene un tipo incorrecto, `npm run dev` muestra el error exacto.
 6. Antes de publicar, revisa la lista «Antes de publicar una crónica» de `SECURITY.md` (autorización de imagen, sin datos personales).
 
+**Cohortes:** el programa tiene hoy dos cohortes, **2026–2027** y **2026–2028**, acompañadas por **MLK Alumni** (red de egresados). La lista vive en `COHORTES` (`src/content.config.ts`): el campo `cohorte` de cada perfil debe ser una de ellas y Nosotros agrupa el equipo por cohorte. Toda crónica de un encuentro del grupo debe representar a ambas cohortes (texto y fotos) y, si lo organizan los egresados, decirlo y ponerlos en `aliados`.
+
 Los contadores de la portada (obras, personas, horas) se calculan solos sumando `beneficiarios` y `horasVoluntariado` de todas las crónicas. El equipo se edita en `src/content/becarios.json`.
 
 Los perfiles del equipo (`src/content/becarios.json`) y la «Historia del programa» de Nosotros siguen siendo **contenido de ejemplo**: reemplázalos por información real. Las crónicas de ejemplo se retiraron el 26 nov 2026 (están en el historial de git); `ejemplo: true` en una crónica muestra una etiqueta visible. Si no hay obras sociales publicadas, la banda de impacto de la portada muestra un mensaje en vez de cifras en cero.

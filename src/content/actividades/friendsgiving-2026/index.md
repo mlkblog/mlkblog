@@ -1,12 +1,13 @@
 ---
-titulo: "Friendsgiving: raíces, tronco y ramas de un liderazgo que sabe agradecer"
+titulo: "Friendsgiving: los egresados MLK reunieron a las dos cohortes para agradecer"
 fecha: 2026-11-28
 ubicacion: "Barranquilla, Atlántico"
-resumen: "El sábado 28 de noviembre nos reunimos en el Friendsgiving, una tarde para fortalecer nuestros lazos y nuestro liderazgo desde la gratitud, con un árbol que cada uno llenó con su propia historia."
+resumen: "El sábado 28 de noviembre, los egresados del programa organizaron un Friendsgiving para las cohortes 2026–2027 y 2026–2028: una tarde para conocernos, agradecer y pensar en el liderazgo que queremos construir."
 categoria: "Nuestro grupo"
 imagen: "./portada.jpg"
 imagenAlt: "Un facilitador habla con micrófono frente a los becarios, sentados en sillas rojas alrededor de mesas bajo una cubierta al aire libre"
 aliados:
+  - "MLK Alumni"
   - "Centro Colombo Americano"
 autor: "Becarios MLK"
 galeria:
@@ -26,40 +27,40 @@ galeria:
     alt: "Vista general de la jornada: los becarios escuchan al facilitador desde sus mesas"
 ---
 
-El sábado 28 de noviembre, bajo el sol de la tarde y alrededor de unas mesas con sillas rojas, nos reunimos para algo que no siempre cabe en la agenda: detenernos a agradecer. Lo llamamos **Friendsgiving**, y fue un espacio pensado para fortalecer lo que nos une como grupo y, desde ahí, nuestras habilidades de liderazgo.
+El sábado 28 de noviembre, los egresados del Programa de Becas Martin Luther King Jr., la red **MLK Alumni**, nos invitaron a un **Friendsgiving**. Fue la primera actividad pensada para reunir a las dos cohortes que hoy forman parte del programa: la **2026–2027** y la **2026–2028**.
 
-## ¿Por qué un Friendsgiving?
+Quienes ya recorrieron este camino quisieron regalarnos una tarde para conocernos, agradecer y fortalecer el liderazgo que el programa nos pide poner al servicio de otros.
 
-En Estados Unidos, el cuarto jueves de noviembre se celebra el Día de Acción de Gracias. El *Friendsgiving* es su versión entre amigos: una reunión para dar gracias con las personas que uno elige como familia. Como becarios de un programa del Centro Colombo Americano, nos pareció la excusa perfecta para tomar esa tradición y llevarla a nuestro terreno.
+## Un regalo de quienes ya pasaron por aquí
 
-Porque el liderazgo no empieza en un escenario ni con un micrófono. Empieza en las relaciones: en reconocer a quienes nos han sostenido, en conocer lo que cada uno trae a la mesa y en decidir qué queremos construir juntos.
+El *Friendsgiving* toma la tradición estadounidense del Día de Acción de Gracias y la celebra entre amigos. Los egresados la eligieron por una razón sencilla: la beca no termina cuando acaba el periodo de cada cohorte. Quienes se gradúan siguen conectados, acompañan a los que llegan y devuelven al programa parte de lo que recibieron.
+
+Para nosotros, ese gesto dice mucho. Que los egresados dedicaran su tiempo a preparar este encuentro es la prueba de que en el programa nadie camina solo.
 
 > «Un tiempo para agradecer, compartir y valorar a las personas que hacen especial nuestro camino». — Lema de la jornada
 
-## Un árbol para cada historia
+## Mi árbol de gratitud
 
-La actividad central giró alrededor de una hoja sencilla: **Mi árbol de gratitud**. Cada uno la llenó en tres partes, y cada parte nos hizo una pregunta distinta:
+La actividad central fue una hoja de trabajo llamada **Mi árbol de gratitud**, que cada becario llenó en tres partes:
 
-- **Las raíces:** las personas que nos han ayudado a llegar hasta aquí. Familias, profesores, amigos, mentores: nadie llega solo a donde está.
-- **El tronco:** las capacidades, los valores y las oportunidades que tenemos hoy. Lo que nos sostiene y nos permite crecer, incluida esta beca.
-- **Las ramas:** lo que queremos lograr y, sobre todo, lo que después queremos compartir con otros.
+- **Raíces:** las personas que nos ayudaron a llegar hasta aquí.
+- **Tronco:** las capacidades, los valores y las oportunidades que tenemos hoy, incluida la beca.
+- **Ramas:** lo que queremos lograr y lo que después queremos compartir con otros.
 
-Escribirlo en papel cambia las cosas. Lo que solemos dar por sentado, como la persona que nos animó a postularnos o el talento que no reconocíamos como tal, de pronto quedó escrito con nombre propio.
+Las mesas mezclaron becarios de ambas cohortes, así que el ejercicio también sirvió para conocer las historias de compañeros con los que no habíamos coincidido.
 
-## La valentía de leerlo en voz alta
+## Compartir en voz alta
 
-Después de escribir vino lo más difícil: compartir. Micrófono en mano, varios becarios leyeron su árbol frente a todos. Hubo voces que temblaban al nombrar a una mamá, a un abuelo o a un profesor, y hubo silencios que dijeron más que cualquier aplauso.
-
-Ahí también se ejercitó el liderazgo: en la confianza para mostrarse tal como uno es y en el respeto de quienes escuchaban sin interrumpir. Un equipo que se conoce así trabaja distinto cuando llega el momento de servir a otros.
+Después, varios becarios leyeron su árbol frente a todos, micrófono en mano. Escuchar de dónde viene cada uno y hacia dónde quiere ir fue, para muchos, el momento más valioso de la tarde.
 
 ## Lo que nos llevamos
 
-- **Liderar empieza por agradecer.** Reconocer nuestras raíces nos recuerda que todo lo que logremos también les pertenece a otros.
-- **Conocernos nos hace más fuertes.** Ahora sabemos un poco más de lo que cada compañero trae al grupo, y eso nos servirá en cada obra social.
-- **Las ramas son para compartir.** Nuestras metas no son solo personales: la beca existe para que lo que crezca en nosotros llegue a más personas.
+- **El liderazgo empieza por reconocer a otros.** Nuestras raíces nos recuerdan que lo que logremos también les pertenece a quienes nos apoyaron.
+- **Dos cohortes, un mismo programa.** Conocernos entre generaciones nos prepara para trabajar juntos en las próximas obras sociales.
+- **Lo que recibimos se devuelve.** Así como los egresados pensaron en nosotros, algún día nos tocará hacer lo mismo por quienes lleguen después.
 
 ## Gracias
 
-Gracias al equipo del programa por preparar este espacio, a quienes facilitaron la jornada y a cada becario que se animó a escribir y a compartir su historia. Nos vamos con el árbol lleno y con más ganas de que sus ramas lleguen lejos.
+Gracias a MLK Alumni por organizar este encuentro, al equipo del programa en el Centro Colombo Americano por acompañarlo y a cada becario de las cohortes 2026–2027 y 2026–2028 que escribió y compartió su historia.
 
-Si quieres ver más momentos del Friendsgiving, síguenos en [Instagram](https://www.instagram.com/mlkbaq/) y [TikTok](https://www.tiktok.com/@mlk.bq_).
+Puedes ver más momentos de la jornada en nuestro [Instagram](https://www.instagram.com/mlkbaq/) y en [TikTok](https://www.tiktok.com/@mlk.bq_).
