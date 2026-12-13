@@ -25,7 +25,6 @@ const obra = esObraSocial(d.categoria);
       <p class="flex flex-wrap items-center gap-x-3 gap-y-2 text-gris">
         <a href={ruta(`/actividades/?categoria=${encodeURIComponent(d.categoria)}`)} class:list={['zona-toque rounded-full px-3 py-0.5 font-semibold', color.etiqueta]}>{d.categoria}</a>
         <time datetime={d.fecha.toISOString()}>{fechaLarga(d.fecha)}</time>
-        {d.ejemplo && <span class="rounded-full border border-linea px-3 py-0.5">Crónica de ejemplo</span>}
       </p>
       <h1 class="max-w-4xl text-4xl font-extrabold sm:text-6xl">{d.titulo}</h1>
       <p class="prosa text-xl text-gris">{d.resumen}</p>

@@ -28,8 +28,6 @@ const actividades = defineCollection({
       aliados: z.array(z.string()).default([]),
       autor: z.string().optional(),
       galeria: z.array(z.object({ src: image(), alt: z.string().min(3) })).default([]),
-      /** true = contenido de ejemplo; muestra una etiqueta visible */
-      ejemplo: z.boolean().default(false),
     }),
 });
 

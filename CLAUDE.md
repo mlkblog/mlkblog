@@ -69,7 +69,7 @@ Auditoría Lighthouse del 15 nov 2026: 99–100 en rendimiento, 100 en accesibil
 
 1. Crea una carpeta en `src/content/actividades/` con el nombre de la URL, p. ej. `2026-03-jornada-salud/`.
 2. Dentro, crea `index.md` y copia las fotos (`.jpg`, `.png`, `.webp`).
-3. Llena el encabezado (frontmatter) siguiendo una crónica existente. Campos obligatorios: `titulo`, `fecha`, `ubicacion`, `resumen` (máx. 220 caracteres), `categoria`, `imagen`, `imagenAlt`, `beneficiarios`, `horasVoluntariado`. Opcionales: `aliados`, `autor`, `galeria` (lista de `{ src, alt }`), `ejemplo`.
+3. Llena el encabezado (frontmatter) siguiendo una crónica existente. Campos obligatorios: `titulo`, `fecha`, `ubicacion`, `resumen` (máx. 220 caracteres), `categoria`, `imagen`, `imagenAlt`, `beneficiarios`, `horasVoluntariado`. Opcionales: `aliados`, `autor`, `galeria` (lista de `{ src, alt }`).
 4. Categorías permitidas: `Educación`, `Medio Ambiente`, `Comunidad` (obras sociales) y `Nuestro grupo` (presentaciones, encuentros y vida del grupo: no suma a las cifras de impacto y no lleva `beneficiarios` ni `horasVoluntariado`). Para agregar una, edítala en `src/content.config.ts` (constante `CATEGORIAS`).
 5. Si un campo falta o tiene un tipo incorrecto, `npm run dev` muestra el error exacto.
 6. Antes de publicar, revisa la lista «Antes de publicar una crónica» de `SECURITY.md` (autorización de imagen, sin datos personales).
@@ -78,7 +78,7 @@ Auditoría Lighthouse del 15 nov 2026: 99–100 en rendimiento, 100 en accesibil
 
 Los contadores de la portada (obras, personas, horas) se calculan solos sumando `beneficiarios` y `horasVoluntariado` de todas las crónicas. El equipo se edita en `src/content/becarios.json`.
 
-Los perfiles del equipo (`src/content/becarios.json`) y la «Historia del programa» de Nosotros siguen siendo **contenido de ejemplo**: reemplázalos por información real. Las crónicas de ejemplo se retiraron el 26 nov 2026 (están en el historial de git); `ejemplo: true` en una crónica muestra una etiqueta visible. Si no hay obras sociales publicadas, la banda de impacto de la portada muestra un mensaje en vez de cifras en cero.
+**Sin contenido de ejemplo en el sitio (13 dic 2026):** se quitaron los perfiles de ejemplo, el recuadro «Historia del programa» y las etiquetas «Crónica de ejemplo» (campo `ejemplo` eliminado). No publiques textos de relleno ni marcadores como «[Completar…]» o rutas de archivos. La sección «El equipo» de Nosotros solo aparece cuando `becarios.json` tiene perfiles reales (`id`, `nombre`, `carrera`, `frase`, `cohorte`). Si no hay obras sociales publicadas, la banda de impacto de la portada muestra un mensaje en vez de cifras en cero.
 
 ## Identidad visual
 

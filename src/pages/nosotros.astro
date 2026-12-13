@@ -4,7 +4,7 @@ import Layout from '../layouts/Layout.astro';
 import { COHORTES } from '../content.config';
 
 const becarios = await getCollection('becarios');
-// El equipo se muestra agrupado por cohorte, de la más antigua a la más nueva
+// El equipo se muestra agrupado por cohorte, de la más antigua a la más nueva; sin perfiles, la sección no aparece
 const porCohorte = COHORTES.map((c) => ({ cohorte: c, miembros: becarios.filter((b) => b.data.cohorte === c) })).filter((g) => g.miembros.length);
 const valores = [
   { nombre: 'Servicio', patron: 'zigzag', fondo: '#addfe9', trazo: 'a', texto: 'Ponemos nuestro tiempo y lo que aprendemos al servicio de quien lo necesita.' },
@@ -20,19 +20,15 @@ const tonosEquipo = [
   { borde: 'border-verde', circulo: 'bg-menta text-verde' },
   { borde: 'border-rojo', circulo: 'bg-rosa text-rojo' },
 ];
-const iniciales = (n: string) => (n.startsWith('[') ? 'MLK' : n.split(' ').map((p) => p[0]).slice(0, 2).join(''));
+const iniciales = (n: string) => n.split(' ').map((p) => p[0]).slice(0, 2).join('');
 ---
-<Layout titulo="Nosotros" descripcion="Quiénes son los Becarios MLK del Centro Colombo Americano: las cohortes 2026–2027 y 2026–2028, la historia del programa, sus valores y su equipo.">
-  <section class="contenedor grid gap-10 pb-16 pt-12 md:grid-cols-[1.2fr_1fr] md:pt-20">
-    <div class="flex flex-col gap-6">
+<Layout titulo="Nosotros" descripcion="Quiénes son los Becarios MLK del Centro Colombo Americano: las cohortes 2026–2027 y 2026–2028, la red de egresados MLK Alumni y los valores que nos guían.">
+  <section class="contenedor pb-16 pt-12 md:pt-20">
+    <div class="flex max-w-4xl flex-col gap-6">
       <h1 class="text-5xl font-extrabold sm:text-6xl">Una beca que se devuelve en servicio</h1>
       <p class="prosa text-xl text-gris">
         El Programa de Becas Martin Luther King Jr. del Centro Colombo Americano apoya a jóvenes con vocación de liderazgo. A cambio, cada cohorte se compromete a diseñar y ejecutar obras sociales con comunidades. Hoy somos dos cohortes, la 2026–2027 y la 2026–2028, acompañadas por MLK Alumni, la red de egresados del programa.
       </p>
-    </div>
-    <div class="prosa self-end rounded-foto bg-crema p-6 text-base sm:p-8">
-      <h2 class="!mt-0 text-2xl font-extrabold">Historia del programa</h2>
-      <p>[Completar con el equipo del Centro: año de creación del programa, por qué lleva el nombre de Martin Luther King Jr., cuántas cohortes ha tenido y qué incluye la beca.]</p>
     </div>
   </section>
 
@@ -58,11 +54,9 @@ const iniciales = (n: string) => (n.startsWith('[') ? 'MLK' : n.split(' ').map((
     </div>
   </section>
 
+  {porCohorte.length > 0 && (
   <section class="cv-auto contenedor flex flex-col gap-10 py-20">
-    <div class="flex flex-wrap items-end justify-between gap-4">
-      <h2 class="text-4xl font-extrabold sm:text-5xl">El equipo</h2>
-      <p class="text-gris">Perfiles de ejemplo: se editan en <code class="rounded bg-papel px-1.5">src/content/becarios.json</code></p>
-    </div>
+    <h2 class="text-4xl font-extrabold sm:text-5xl">El equipo</h2>
     {porCohorte.map((g) => (
       <div class="flex flex-col gap-6">
         <h3 class="text-2xl font-extrabold">Cohorte {g.cohorte}</h3>
@@ -79,4 +73,5 @@ const iniciales = (n: string) => (n.startsWith('[') ? 'MLK' : n.split(' ').map((
       </div>
     ))}
   </section>
+  )}
 </Layout>

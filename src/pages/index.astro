@@ -14,7 +14,6 @@ const recientes = actividades.slice(0, 3);
 const obras = actividades.filter((a) => esObraSocial(a.data.categoria));
 const personas = obras.reduce((s, a) => s + a.data.beneficiarios, 0);
 const horas = obras.reduce((s, a) => s + a.data.horasVoluntariado, 0);
-const hayEjemplos = obras.some((a) => a.data.ejemplo);
 
 // Formas de sumarse: cada una con su color de la paleta (tinte de fondo + píldora del tono pleno)
 const formas = [
@@ -47,7 +46,7 @@ const formas = [
     <div class:list={['contenedor grid gap-10 py-14 md:grid-cols-[1fr_2.4fr]', obras.length > 0 ? 'md:items-end' : 'md:items-center']}>
       <div class="flex flex-col gap-3">
         <h2 id="titulo-impacto" class="text-3xl font-extrabold text-white">Nuestro impacto hasta hoy</h2>
-        {obras.length > 0 && <p class="text-cielo">Cifras sumadas automáticamente a partir de las crónicas publicadas.{hayEjemplos && ' Hoy incluyen crónicas de ejemplo.'}</p>}
+        {obras.length > 0 && <p class="text-cielo">Cifras sumadas automáticamente a partir de las crónicas publicadas.</p>}
       </div>
       {obras.length > 0 ? (
         <div class="grid gap-8 sm:grid-cols-3">

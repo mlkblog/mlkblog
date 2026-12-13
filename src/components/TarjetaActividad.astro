@@ -40,7 +40,6 @@ const color = coloresCategoria(d.categoria);
     <p class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-gris">
       <span class:list={['rounded-full px-3 py-0.5 font-semibold', color.etiqueta]}>{d.categoria}</span>
       <time datetime={d.fecha.toISOString()}>{fechaLarga(d.fecha)}</time>
-      {d.ejemplo && <span class="rounded-full border border-linea px-3 py-0.5">Crónica de ejemplo</span>}
     </p>
     <Titulo class:list={['font-extrabold text-azul group-hover:underline decoration-sol decoration-4 underline-offset-4', destacada ? 'text-3xl sm:text-4xl' : 'text-2xl']}>
       {d.titulo}
